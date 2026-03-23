@@ -1,0 +1,180 @@
+import 'package:e_commerce/model/product.dart';
+
+final List<Product> products = [
+  Product(
+    name: "Nike Air Max 270",
+    price: 120,
+    image: "https://images.pexels.com/photos/2529148/pexels-photo-2529148.jpeg",
+    description: "Comfortable running shoes for daily wear.",
+  ),
+  Product(
+    name: "Adidas Ultraboost",
+    price: 150,
+    image: "https://images.pexels.com/photos/845434/pexels-photo-845434.jpeg",
+    description: "High-performance running shoes with great support.",
+  ),
+  Product(
+    name: "Apple Watch Series 8",
+    price: 399,
+    image: "https://images.pexels.com/photos/190819/pexels-photo-190819.jpeg",
+    description: "Smartwatch with health and fitness tracking.",
+  ),
+  Product(
+    name: "Levi's Denim Jacket",
+    price: 89,
+    image: "https://images.pexels.com/photos/2983464/pexels-photo-2983464.jpeg",
+    description: "Classic denim jacket for casual wear.",
+  ),
+  Product(
+    name: "Ray-Ban Aviator Sunglasses",
+    price: 160,
+    image: "https://images.pexels.com/photos/298863/pexels-photo-298863.jpeg",
+    description: "Iconic aviator sunglasses.",
+  ),
+  Product(
+    name: "Leather Handbag",
+    price: 200,
+    image: "https://images.pexels.com/photos/2988507/pexels-photo-2988507.jpeg",
+    description: "Stylish leather handbag for women.",
+  ),
+  Product(
+    name: "Casual Sneakers",
+    price: 95,
+    image: "https://images.pexels.com/photos/2988427/pexels-photo-2988427.jpeg",
+    description: "Comfortable casual sneakers for daily wear.",
+  ),
+  Product(
+    name: "Smart Glasses",
+    price: 120,
+    image: "https://images.pexels.com/photos/2988500/pexels-photo-2988500.jpeg",
+    description: "Trendy smart glasses with UV protection.",
+  ),
+  Product(
+    name: "Fitness Tracker",
+    price: 130,
+    image: "https://images.pexels.com/photos/2983467/pexels-photo-2983467.jpeg",
+    description: "Track your daily activity and health metrics.",
+  ),
+  Product(
+    name: "Winter Jacket",
+    price: 180,
+    image: "https://images.pexels.com/photos/2988646/pexels-photo-2988646.jpeg",
+    description: "Warm winter jacket for cold days.",
+  ),
+
+
+  Product(
+    name: "Puma Running Shoes",
+    price: 110,
+    image: "https://images.pexels.com/photos/2529144/pexels-photo-2529144.jpeg",
+    description: "Lightweight running shoes for everyday use.",
+  ),
+  Product(
+    name: "Casio Digital Watch",
+    price: 80,
+    image: "https://images.pexels.com/photos/190819/pexels-photo-190819.jpeg",
+    description: "Classic digital watch with multiple features.",
+  ),
+  Product(
+    name: "Formal Leather Shoes",
+    price: 140,
+    image: "https://images.pexels.com/photos/19090/pexels-photo-19090.jpeg",
+    description: "Elegant leather shoes for formal occasions.",
+  ),
+  Product(
+    name: "Sunglasses Classic",
+    price: 75,
+    image: "https://images.pexels.com/photos/3785074/pexels-photo-3785074.jpeg",
+    description: "Stylish sunglasses with UV protection.",
+  ),
+  Product(
+    name: "Women Tote Bag",
+    price: 180,
+    image: "https://images.pexels.com/photos/2988510/pexels-photo-2988510.jpeg",
+    description: "Spacious tote bag for daily essentials.",
+  ),
+  Product(
+    name: "Beanie Hat",
+    price: 25,
+    image: "https://images.pexels.com/photos/2988573/pexels-photo-2988573.jpeg",
+    description: "Warm beanie hat for winter season.",
+  ),
+  Product(
+    name: "Leather Wallet",
+    price: 50,
+    image: "https://images.pexels.com/photos/2988568/pexels-photo-2988568.jpeg",
+    description: "Compact leather wallet for men.",
+  ),
+  Product(
+    name: "Sports Cap",
+    price: 30,
+    image: "https://images.pexels.com/photos/2988524/pexels-photo-2988524.jpeg",
+    description: "Comfortable sports cap for outdoor activities.",
+  ),
+  Product(
+    name: "Smartphone Case",
+    price: 20,
+    image: "https://images.pexels.com/photos/50711/pexels-photo-50711.jpeg",
+    description: "Durable and stylish smartphone case.",
+  ),
+  Product(
+    name: "Bluetooth Headphones",
+    price: 120,
+    image: "https://images.pexels.com/photos/3394656/pexels-photo-3394656.jpeg",
+    description: "Wireless headphones with clear sound quality.",
+  ),
+  Product(
+    name: "Travel Backpack",
+    price: 90,
+    image: "https://images.pexels.com/photos/2988527/pexels-photo-2988527.jpeg",
+    description: "Durable backpack for traveling and school.",
+  ),
+  Product(
+    name: "Casual Hoodie",
+    price: 70,
+    image: "https://images.pexels.com/photos/2988636/pexels-photo-2988636.jpeg",
+    description: "Comfortable hoodie for casual wear.",
+  ),
+  Product(
+    name: "Jeans Slim Fit",
+    price: 95,
+    image: "https://images.pexels.com/photos/2983461/pexels-photo-2983461.jpeg",
+    description: "Trendy slim fit jeans for men and women.",
+  ),
+  Product(
+    name: "Sports Watch",
+    price: 150,
+    image: "https://images.pexels.com/photos/190819/pexels-photo-190819.jpeg",
+    description: "Sports watch with heart rate monitor.",
+  ),
+  Product(
+    name: "Running Shorts",
+    price: 40,
+    image: "https://images.pexels.com/photos/2988523/pexels-photo-2988523.jpeg",
+    description: "Lightweight running shorts for athletes.",
+  ),
+  Product(
+    name: "Leather Belt",
+    price: 35,
+    image: "https://images.pexels.com/photos/2988570/pexels-photo-2988570.jpeg",
+    description: "Durable leather belt for daily wear.",
+  ),
+  Product(
+    name: "Sunglasses Sport",
+    price: 90,
+    image: "https://images.pexels.com/photos/2988600/pexels-photo-2988600.jpeg",
+    description: "Sporty sunglasses for outdoor activities.",
+  ),
+  Product(
+    name: "Winter Boots",
+    price: 160,
+    image: "https://images.pexels.com/photos/2988645/pexels-photo-2988645.jpeg",
+    description: "Warm and comfortable boots for winter.",
+  ),
+  Product(
+    name: "Fitness Gloves",
+    price: 25,
+    image: "https://images.pexels.com/photos/2988632/pexels-photo-2988632.jpeg",
+    description: "Gloves to protect hands during workouts.",
+  ),
+];
