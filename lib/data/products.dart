@@ -62,7 +62,7 @@ final List<Product> products = [
     description: "Warm winter jacket for cold days.",
   ),
 
-  // ---------- 20 منتجات إضافية ----------
+
   Product(
     name: "Puma Running Shoes",
     price: 110,

@@ -4,7 +4,7 @@ import 'bloc/cart/cartbloc.dart';
 import 'bloc/favorite/favoritebloc.dart';
 import 'bloc/search/searchbloc.dart';
 import 'data/products.dart';
-import 'view//homescreen.dart';
+import 'view/homescreen.dart';
 
 void main() {
   runApp(MyApp());
